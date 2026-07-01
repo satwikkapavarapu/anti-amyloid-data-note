@@ -17,6 +17,3 @@ The package harmonizes public information about lecanemab/LEQEMBI, donanemab/KIS
 
 Values are derived from public FDA prescribing information, ClinicalTrials.gov records, and pivotal trial publications or records. Cross-trial comparisons are descriptive and hypothesis-generating only; they do not constitute head-to-head evidence and do not support treatment ranking.
 
-## Citation
-
-If reused before formal publication, cite the repository and the source audit file. A permanent identifier should be added before journal submission if the repository is archived through Zenodo or another repository service.
