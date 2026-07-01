@@ -1,0 +1,35 @@
+column_name,definition,unit,allowed_values_or_format,source_or_calculation,notes
+drug,Generic drug name.,text,lecanemab or donanemab,Extracted,Lowercase generic name.
+brand_name,FDA brand name.,text,LEQEMBI or KISUNLA,Extracted,
+trial_name,Trial or study label used in source.,text,Free text,Extracted,
+trial_id,ClinicalTrials.gov identifier.,text,NCT######## when verified,Extracted,Row 3 has an explicit ID conflict noted.
+source_type,Type of sources used for row.,text,Semicolon-separated categories,Extracted,
+source_file,Source file or PubMed record used.,text,File names or PubMed PMID,Extracted,
+source_page_or_section,"Page, slide, table, section, or registry field.",text,Free text,Extracted,Use page numbers where available.
+endpoint,Endpoint represented by row.,text,"CDR-SB, iADRS, ADAS-Cog13/14, ADCS, ARIA-E regimen comparison",Extracted,
+trial_duration_weeks,Endpoint or safety-comparison time horizon.,weeks,Number or blank,Extracted/derived from source wording,Lecanemab uses label Week 77 mapping for Month 18; donanemab efficacy endpoint is Week 76.
+treatment_change,Adjusted mean change from baseline in active-treatment arm.,endpoint scale units,Number or blank,Extracted,Endpoint direction varies by scale.
+control_change,Adjusted mean change from baseline in placebo/control arm.,endpoint scale units,Number or blank,Extracted,For row 3 this is blank because it is not an efficacy endpoint.
+absolute_benefit,Absolute endpoint difference favoring treatment where direction is interpretable.,endpoint scale units,Number or blank,Calculated/reported,CDR-SB uses control_change - treatment_change. Some functional scales use reported difference due opposite direction.
+relative_slowing_percent,Percent slowing/relative difference reported by source.,percent,Number or blank,Extracted when reported,Not calculated unless source formula/value supports it.
+infusion_interval_weeks,Scheduled interval between infusions.,weeks,Number or blank,Extracted,
+planned_infusions,"Burden proxy: dosing duration divided by interval, or regimen-comparison time horizon divided by interval.",infusions,Number or blank,Calculated,Not actual administered doses.
+scheduled_mri_count,Baseline MRI plus required scheduled monitoring MRIs.,count,Integer or blank,Calculated from monitoring schedule,Symptom-triggered MRIs are excluded.
+aria_e_treatment_percent,ARIA-E percentage in treatment arm or original regimen row.,percent,Number or blank,Extracted,Row 3 uses original regimen as treatment column.
+aria_e_control_percent,ARIA-E percentage in placebo/control arm or modified regimen row.,percent,Number or blank,Extracted,Row 3 uses modified regimen as comparator.
+aria_e_excess_percent,ARIA-E treatment minus control difference.,percentage points,Number or blank,Calculated,
+aria_h_treatment_percent,ARIA-H percentage in treatment arm or original regimen row.,percent,Number or blank,Extracted,
+aria_h_control_percent,ARIA-H percentage in placebo/control arm or modified regimen row.,percent,Number or blank,Extracted,
+aria_h_excess_percent,ARIA-H treatment minus control difference.,percentage points,Number or blank,Calculated,
+infusion_reaction_treatment_percent,Infusion-related reaction percentage in treatment arm.,percent,Number or blank,Extracted,
+infusion_reaction_control_percent,Infusion-related reaction percentage in placebo/control arm.,percent,Number or blank,Extracted,
+infusion_reaction_excess_percent,Infusion-related reaction treatment minus control difference.,percentage points,Number or blank,Calculated,
+discontinuation_treatment_percent,Stopped treatment because of adverse reaction in treatment arm.,percent,Number or blank,Extracted,
+discontinuation_control_percent,Stopped treatment because of adverse reaction in placebo/control arm.,percent,Number or blank,Extracted,
+discontinuation_excess_percent,Discontinuation treatment minus control difference.,percentage points,Number or blank,Calculated,
+dosing_strategy,Dose regimen and stopping rule text.,text,Free text,Extracted/summarized,
+monitoring_schedule_text,MRI monitoring schedule.,text,Free text,Extracted/summarized,
+calculation_notes,How derived values were produced.,text,Free text,Calculated/extracted,
+source_quote,Short exact source snippet or compact numeric quote.,text,Free text,Extracted,Kept short for auditability.
+verification_status,Verification status for row.,text,verified; partially verified; not verified,Assigned,
+notes,Interpretive caveats and row-specific limitations.,text,Free text,Assigned,

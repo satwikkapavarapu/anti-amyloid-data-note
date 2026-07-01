@@ -1,0 +1,40 @@
+value_name,drug,trial_name,value,source_file,page_number,section_or_table,exact_quote,confidence_level,notes
+lecanemab trial ID,lecanemab,CLARITY AD / Study 2,NCT03887455,NCT03887455.csv,,NCT Number; Study Title,NCT03887455; Clarity AD,high,Registry row verifies ID and acronym.
+lecanemab dosing interval,lecanemab,CLARITY AD / Study 2,2 weeks,761269Orig1s001lbl.pdf,2,Dosage and Administration 2.2,once every two weeks,high,
+lecanemab endpoint duration,lecanemab,CLARITY AD / Study 2,77 weeks,761269Orig1s001lbl.pdf,13,Table 6 footnote,Month 18 represents Week 77 in Study 2,high,Used for planned-infusion proxy.
+lecanemab CDR-SB treatment/control,lecanemab,CLARITY AD / Study 2,1.21 / 1.66,761269Orig1s001lbl.pdf,18,Table 8,CDR-SB ... 1.21 ... 1.66,high,FDA label values.
+lecanemab CDR-SB difference,lecanemab,CLARITY AD / Study 2,-0.45 (27%),761269Orig1s001lbl.pdf,17-18,Table 8,-0.45 (-27%),high,Stored as absolute benefit 0.45 and relative slowing 27.
+lecanemab ADAS-Cog14,lecanemab,CLARITY AD / Study 2,4.140 / 5.581 / 1.442,761269Orig1s001lbl.pdf,18,Table 8,ADAS-Cog14 ... 4.140 ... 5.581,high,Label-reported difference is 1.442.
+lecanemab ADCS MCI-ADL,lecanemab,CLARITY AD / Study 2,-3.5 / -5.5 / 2.0,761269Orig1s001lbl.pdf,18,Table 8,ADCS MCI-ADL ... -3.5 ... -5.5,high,Endpoint direction differs from CDR-SB.
+lecanemab ARIA-E,lecanemab,CLARITY AD / Study 2,13% / 2%,761269Orig1s001lbl.pdf,5,Warnings 5.1,ARIA-E ... 13% ... 2%,high,
+lecanemab ARIA-H,lecanemab,CLARITY AD / Study 2,17% / 9%,761269Orig1s001lbl.pdf,5-6,Warnings 5.1,ARIA-H ... 17% ... 9%,high,
+lecanemab infusion reaction,lecanemab,CLARITY AD / Study 2,26% / 7%,761269Orig1s001lbl.pdf,8,Warnings 5.3,infusion-related reactions ... 26% ... 7%,high,
+lecanemab discontinuation,lecanemab,CLARITY AD / Study 2,7% / 3%,761269Orig1s001lbl.pdf,9,Adverse Reactions 6.1,7% ... compared to 3%,high,Stopped study treatment because of adverse reaction.
+lecanemab MRI schedule,lecanemab,CLARITY AD / Study 2,4 scheduled MRIs,761269Orig1s001lbl.pdf,3,Monitoring for ARIA,"MRI prior to the 5th, 7th, and 14th infusions",medium,Count includes baseline MRI plus three required follow-up MRIs.
+lecanemab NEJM corroboration,lecanemab,CLARITY AD / Study 2,CDR-SB 1.21 / 1.66,nejmoa2212948.pptx,slide 6,Table 2 image,Adjusted mean change ... 1.21 ... 1.66,high,Raster slide table corroborates FDA label values.
+lecanemab NEJM adverse-event corroboration,lecanemab,CLARITY AD / Study 2,ARIA-E 12.6% / 1.7%,nejmoa2212948.pptx,slide 7,Table 3 image,ARIA-E ... 113 (12.6) ... 15 (1.7),high,More precise paper percentages; main dataset uses rounded label percentages.
+donanemab trial ID,donanemab,TRAILBLAZER-ALZ 2 / Study 1,NCT04437511,NCT04437511.csv,,NCT Number; Study Title,NCT04437511; TRAILBLAZER-ALZ 2,high,Registry row verifies ID and title.
+donanemab dosing interval,donanemab,TRAILBLAZER-ALZ 2 / Study 1,4 weeks,761248s004lbl.pdf,2,Dosage and Administration 2.2,every four weeks,high,
+donanemab dosing period,donanemab,TRAILBLAZER-ALZ 2 / Study 1,72 weeks,PubMed PMID 37459141,abstract,Interventions,every 4 weeks for 72 weeks,high,Used for planned-infusion proxy.
+donanemab endpoint duration,donanemab,TRAILBLAZER-ALZ 2 / Study 1,76 weeks,761248s004lbl.pdf,14,Clinical Studies 14,baseline to 76 weeks,high,Efficacy endpoint duration.
+donanemab CDR-SB treatment/control,donanemab,TRAILBLAZER-ALZ 2 / Study 1,1.72 / 2.42,761248s004lbl.pdf,14,Table 9,CDR-SB ... 1.72 ... 2.42,high,FDA label values.
+donanemab CDR-SB difference,donanemab,TRAILBLAZER-ALZ 2 / Study 1,-0.70 (29%),761248s004lbl.pdf,14,Table 9,-0.70 (29%),high,Stored as absolute benefit 0.70 and relative slowing 29.
+donanemab iADRS,donanemab,TRAILBLAZER-ALZ 2 / Study 1,-10.2 / -13.1 / 2.92,PubMed PMID 37459141,abstract,Results,"iADRS ... -10.2 ... -13.1 ... difference, 2.92",high,PubMed abstract supplied by user link verifies iADRS values.
+donanemab ADAS-Cog13,donanemab,TRAILBLAZER-ALZ 2 / Study 1,5.46 / 6.79 / 1.33,761248s004lbl.pdf,14-15,Table 9,ADAS-Cog13 ... 5.46 ... 6.79,high,
+donanemab ADCS-iADL,donanemab,TRAILBLAZER-ALZ 2 / Study 1,-4.42 / -6.13 / 1.70,761248s004lbl.pdf,15,Table 9,ADCS-iADL ... -4.42 ... -6.13,high,Endpoint direction differs from CDR-SB.
+donanemab ARIA-E,donanemab,TRAILBLAZER-ALZ 2 / Study 1,24% / 2%,761248s004lbl.pdf,6,Warnings 5.1,ARIA-E ... 24% ... 2%,high,
+donanemab ARIA-H,donanemab,TRAILBLAZER-ALZ 2 / Study 1,31% / 13%,761248s004lbl.pdf,6,Warnings 5.1,ARIA-H ... 31% ... 13%,high,
+donanemab infusion reaction,donanemab,TRAILBLAZER-ALZ 2 / Study 1,9% / 0.5%,761248s004lbl.pdf,8-9,Warnings 5.3 / Table 7,9% ... compared to 0.5%,high,
+donanemab discontinuation,donanemab,TRAILBLAZER-ALZ 2 / Study 1,13% / 4%,761248s004lbl.pdf,9,Adverse Reactions 6.1,13% ... compared to 4%,high,Stopped study treatment because of adverse reaction.
+donanemab MRI schedule,donanemab,TRAILBLAZER-ALZ 2 / Study 1,5 scheduled MRIs,761248s004lbl.pdf,3,Monitoring for ARIA,"MRI prior to the 2nd, 3rd, 4th, and 7th infusions",medium,Count includes baseline MRI plus four required follow-up MRIs.
+donanemab amyloid stopping rule,donanemab,TRAILBLAZER-ALZ 2 / Study 1,PET-based stopping,761248s004lbl.pdf,13,Clinical Studies 14,switched to placebo based on amyloid PET levels,high,
+donanemab regimen trial ID,donanemab,donanemab dosing-regimen / Study 2 safety comparison,NCT05738486,NCT05738486.csv,,NCT Number; Brief Summary,different donanemab dosing regimens,high,Registry verifies user-provided NCT05738486 as dosing-regimen study.
+donanemab regimen label ID conflict,donanemab,donanemab dosing-regimen / Study 2 safety comparison,NCT0337403 in supplied label,761248s004lbl.pdf,15,Clinical Studies 14 Study 2,Study 2 (NCT0337403),high,Conflicts with uploaded NCT05738486 registry file; manual review needed.
+donanemab original regimen,donanemab,donanemab dosing-regimen / Study 2 safety comparison,700/700/700/1400 mg,761248s004lbl.pdf,8,Adverse Reactions 6.1,"700 mg/700 mg/700 mg/1,400 mg",high,Original regimen comparator.
+donanemab modified regimen,donanemab,donanemab dosing-regimen / Study 2 safety comparison,350/700/1050/1400 mg,761248s004lbl.pdf,2,Table 1,"350 mg; 700 mg; 1,050 mg; 1,400 mg",high,Recommended modified regimen.
+donanemab regimen ARIA-E,donanemab,donanemab dosing-regimen / Study 2 safety comparison,24.9% / 16.2%,761248s004lbl.pdf,15,Table 10,ARIA-E Overall ... 50 (24.9) ... 33 (16.2),high,Original regimen versus modified regimen.
+donanemab regimen ARIA-H,donanemab,donanemab dosing-regimen / Study 2 safety comparison,28.1% / 25.2%,761248s004lbl.pdf,15,Table 10,ARIA-H Overall ... 56 (28.1) ... 51 (25.2),high,Original regimen versus modified regimen.
+donanemab regimen comparison duration,donanemab,donanemab dosing-regimen / Study 2 safety comparison,52 weeks,761248s004lbl.pdf,15,Table 10,in 52 Weeks,high,Used for regimen-comparison planned-infusion proxy.
+lecanemab planned infusions,lecanemab,CLARITY AD / Study 2,38.5,calculation,,77 / 2,77 weeks / 2 weeks,medium,Schedule-derived burden proxy.
+donanemab Study 1 planned infusions,donanemab,TRAILBLAZER-ALZ 2 / Study 1,18,calculation,,72 / 4,72 weeks / 4 weeks,medium,"Uses explicit dosing period, not Week 76 endpoint."
+donanemab regimen planned infusions,donanemab,donanemab dosing-regimen / Study 2 safety comparison,13,calculation,,52 / 4,52 weeks / 4 weeks,medium,Safety endpoint horizon burden proxy.
