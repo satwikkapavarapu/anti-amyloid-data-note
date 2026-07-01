@@ -6,12 +6,12 @@ The package harmonizes public information about lecanemab/LEQEMBI, donanemab/KIS
 
 ## Files
 
-- `anti_amyloid_burden_adjusted_dataset.csv` - main harmonized dataset.
-- `anti_amyloid_data_dictionary.csv` - column definitions, units, formats, and notes.
-- `anti_amyloid_source_audit.csv` - source traceability and extraction notes.
-- `anti_amyloid_calculations.csv` - formulas, input values, and derived metric checks.
-- `anti_amyloid_findings_memo.md` - descriptive summary of core findings.
-- `anti_amyloid_uncertainties.md` - assumptions, unresolved ambiguities, and missingness notes.
+- [`anti_amyloid_burden_adjusted_dataset.csv`](https://raw.githubusercontent.com/satwikkapavarapu/anti-amyloid-data-note/main/anti_amyloid_burden_adjusted_dataset.csv) - main harmonized dataset.
+- [`anti_amyloid_data_dictionary.csv`](https://raw.githubusercontent.com/satwikkapavarapu/anti-amyloid-data-note/main/anti_amyloid_data_dictionary.csv) - column definitions, units, formats, and notes.
+- [`anti_amyloid_source_audit.csv`](https://raw.githubusercontent.com/satwikkapavarapu/anti-amyloid-data-note/main/anti_amyloid_source_audit.csv) - source traceability and extraction notes.
+- [`anti_amyloid_calculations.csv`](https://raw.githubusercontent.com/satwikkapavarapu/anti-amyloid-data-note/main/anti_amyloid_calculations.csv) - formulas, input values, and derived metric checks.
+- [`anti_amyloid_findings_memo.md`](https://raw.githubusercontent.com/satwikkapavarapu/anti-amyloid-data-note/main/anti_amyloid_findings_memo.md) - descriptive summary of core findings.
+- [`anti_amyloid_uncertainties.md`](https://raw.githubusercontent.com/satwikkapavarapu/anti-amyloid-data-note/main/anti_amyloid_uncertainties.md) - assumptions, unresolved ambiguities, and missingness notes.
 
 ## Scope
 
